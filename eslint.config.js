@@ -1,4 +1,10 @@
+// https://docs.expo.dev/guides/using-eslint/
 const { defineConfig } = require('eslint/config');
-const expo = require('eslint-config-expo/flat');
+const expoConfig = require('eslint-config-expo/flat');
 
-module.exports = defineConfig([expo]);
+module.exports = defineConfig([
+  expoConfig,
+  {
+    ignores: ['dist/*'],
+  },
+]);

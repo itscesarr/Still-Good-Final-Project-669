@@ -3,7 +3,7 @@ import { Pressable, ScrollView, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import { usePantry } from '../../../pantry/PantryProvider';
-import { Action, color, s } from '../../../community/ui';
+import { Action, s } from '../../../community/ui';
 
 type Recipe = { title: string; time: string; description: string; needs: string[] };
 const recipes: Recipe[] = [
