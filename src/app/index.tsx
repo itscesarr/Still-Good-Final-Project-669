@@ -1,2 +1,2 @@
 import { Redirect } from 'expo-router';
-export default function Home() { return <Redirect href="/community" />; }
+export default function Home() { return <Redirect href="/recipes" />; }

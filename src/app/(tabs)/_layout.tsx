@@ -17,6 +17,8 @@ export default function MainTabs() {
         tabBarHideOnKeyboard: true,
       }}
     >
+      <Tabs.Screen name="recipes/index" options={{ title: 'Recipes', headerShown: false }} />
+      <Tabs.Screen name="pantry/index" options={{ title: 'Pantry', headerShown: false }} />
       <Tabs.Screen name="community/index" options={{ title: 'Community', headerShown: false }} />
       <Tabs.Screen name="community/inbox" options={{ title: 'Messages' }} />
     </Tabs>
