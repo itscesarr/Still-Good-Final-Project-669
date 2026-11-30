@@ -1,7 +1,7 @@
-import { Platform, Pressable, StyleSheet, Text } from 'react-native';
+import { Pressable, StyleSheet, Text } from 'react-native';
+import { serif } from './typography';
 
 export const color = { paper: '#FBFAF5', ink: '#1E3026', green: '#28583F', muted: '#506456', line: '#CFD6C9', pale: '#E6EDDF', clay: '#88452D' };
-export const serif = Platform.select({ ios: 'Georgia', android: 'serif', web: 'Georgia' });
 export const s = StyleSheet.create({
   page: { flex: 1, backgroundColor: color.paper },
   column: { width: '100%', maxWidth: 640, alignSelf: 'center', paddingHorizontal: 22, paddingBottom: 32 },

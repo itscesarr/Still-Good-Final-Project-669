@@ -4,7 +4,7 @@ import { FlatList, Pressable, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useBoard } from '../../../community/BoardProvider';
 import { viewer, type Kind, type Post } from '../../../community/data';
-import { Action, color, s, serif } from '../../../community/ui';
+import { Action, color, s } from '../../../community/ui';
 
 function PostCard({ post }: { post: Post }) {
   const { board, setBoard } = useBoard();
@@ -44,7 +44,7 @@ function FeedList({ ingredient }: { ingredient?: string }) {
     <FlatList keyboardShouldPersistTaps="handled" contentContainerStyle={s.column} data={posts} keyExtractor={post => post.id}
       ListHeaderComponent={<View>
         <View style={[s.row, s.divider, { justifyContent: 'space-between', paddingVertical: 9 }]}>
-          <Text style={{ fontFamily: serif, fontSize: 24, fontStyle: 'italic', color: color.green }}>Still Good</Text>
+          <Text style={s.wordmark}>Still Good</Text>
         </View>
         <View style={[s.row, { paddingTop: 22, paddingBottom: 16, justifyContent: 'space-between' }]}>
           <Text accessibilityRole="header" style={s.heading}>Community</Text>
